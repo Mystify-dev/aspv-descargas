@@ -1,11 +1,16 @@
-<!DOCTYPE html>
+git add .<!DOCTYPE html>
 <html lang="es-MX">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#090e1a" />
-  <meta name="description" content="Portal oficial de descargas, actualizaciones y guía rápida de instalación para ASPV Móvil en dispositivos Android." />
-  <title>ASPV Móvil — Portal de Descargas y Actualizaciones</title>
+  <meta name="theme-color" content="#070b14" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="Portal privado de descargas y actualizaciones para personal autorizado de ASPV." />
+  <title>Portal Privado — ASPV Móvil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -17,443 +22,480 @@
   <div class="bg-glow bg-glow--primary" aria-hidden="true"></div>
   <div class="bg-glow bg-glow--secondary" aria-hidden="true"></div>
 
-  <!-- Header Corporativo -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand" aria-label="ASPV Móvil Inicio">
-        <div class="brand-logo" aria-hidden="true">
+  <!-- =========================================================
+       1. PANTALLA DE LOGIN INICIAL (GATEKEEPER)
+       ========================================================= -->
+  <section id="loginGatekeeper" class="gatekeeper" aria-labelledby="gatekeeperTitle">
+    <div class="gatekeeper-card">
+      <div class="gatekeeper-brand">
+        <div class="gatekeeper-logo" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
-              <linearGradient id="aspvShield" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+              <linearGradient id="aspvGateShield" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#38BDF8" />
                 <stop offset="100%" stop-color="#2563EB" />
               </linearGradient>
             </defs>
-            <rect x="2" y="2" width="44" height="44" rx="12" fill="#0F172A" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" />
-            <path d="M24 9L38 15.2V25.4C38 34.4 32.03 42.33 24 45C15.97 42.33 10 34.4 10 25.4V15.2L24 9Z" fill="url(#aspvShield)" fill-opacity="0.18" stroke="url(#aspvShield)" stroke-width="2.2" stroke-linejoin="round" />
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="#0F172A" stroke="rgba(56,189,248,0.4)" stroke-width="1.5" />
+            <path d="M24 9L38 15.2V25.4C38 34.4 32.03 42.33 24 45C15.97 42.33 10 34.4 10 25.4V15.2L24 9Z" fill="url(#aspvGateShield)" fill-opacity="0.18" stroke="url(#aspvGateShield)" stroke-width="2.2" stroke-linejoin="round" />
             <path d="M18.5 25.5L22.3 29.3L30 21" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </div>
-        <div class="brand-text">
-          <span class="brand-eyebrow">Plataforma Corporativa de Ajustadores</span>
-          <h1 class="brand-title">ASPV Móvil — Portal de Descargas y Actualizaciones</h1>
-        </div>
-      </a>
-
-      <nav class="header-nav" aria-label="Navegación rápida">
-        <a href="#descarga" class="nav-link">Descargar</a>
-        <a href="#instalacion" class="nav-link">Instalación</a>
-        <a href="#manual" class="nav-link">Manual Rápido</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="main-content">
-    <!-- 1. Hero y Tarjeta de Descarga Principal -->
-    <section id="descarga" class="hero-section">
-      <div class="container">
-        <div class="download-card">
-          <div class="download-card__main">
-            <div class="platform-pill">
-              <svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
-              </svg>
-              <span>Aplicación Oficial para Android (.APK)</span>
-            </div>
-
-            <h2 class="hero-heading">Lleva el control operativo de tus siniestros en campo</h2>
-            <p class="hero-subtitle">
-              Descarga e instala la versión más reciente de <strong>ASPV Móvil</strong> para gestionar expedientes, evidencias fotográficas, documentos, guardias y comisiones en tiempo real.
-            </p>
-
-            <!-- Metadatos dinámicos de la versión -->
-            <div class="version-meta-grid" aria-live="polite">
-              <div class="meta-box">
-                <span class="meta-label">Versión actual</span>
-                <div class="meta-value-wrap">
-                  <span id="versionBadge" class="version-badge is-loading">Consultando...</span>
-                </div>
-              </div>
-              <div class="meta-box">
-                <span class="meta-label">Fecha de publicación</span>
-                <span id="versionDate" class="meta-value is-loading">Cargando fecha...</span>
-              </div>
-            </div>
-
-            <!-- Botón Principal de Descarga -->
-            <div class="cta-group">
-              <a
-                id="downloadBtn"
-                href="#"
-                class="btn-download is-disabled"
-                aria-disabled="true"
-                rel="noopener"
-              >
-                <span class="btn-download__label">⬇️ Descargar APK para Android</span>
-                <span id="downloadBtnSub" class="btn-download__sub">Verificando enlace más reciente...</span>
-              </a>
-
-              <button type="button" id="refreshVersionBtn" class="btn-icon-secondary" title="Verificar si hay nueva actualización" aria-label="Actualizar información de versión">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                  <path d="M3 3v5h5" />
-                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
-                  <path d="M16 16h5v5" />
-                </svg>
-              </button>
-            </div>
-
-            <p id="versionAlert" class="status-banner" hidden></p>
-          </div>
-
-          <!-- Panel lateral: Notas de la versión -->
-          <aside class="download-card__notes" aria-labelledby="releaseNotesTitle">
-            <div class="notes-header">
-              <div class="notes-header__title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                  <polyline points="14 2 14 8 20 8" />
-                  <line x1="16" y1="13" x2="8" y2="13" />
-                  <line x1="16" y1="17" x2="8" y2="17" />
-                  <line x1="10" y1="9" x2="8" y2="9" />
-                </svg>
-                <h3 id="releaseNotesTitle">Notas de la versión</h3>
-              </div>
-              <span id="statusDot" class="live-indicator" title="Conectado con servidor ASPV">En línea</span>
-            </div>
-
-            <div id="versionNotes" class="notes-body is-loading">
-              Obteniendo novedades y mejoras de esta versión desde el servidor de ASPV...
-            </div>
-
-            <div class="requirements-strip">
-              <div class="req-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
-                  <line x1="12" y1="18" x2="12.01" y2="18" />
-                </svg>
-                <span>Requiere Android 8.0 o superior</span>
-              </div>
-              <div class="req-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
-                <span>Paquete verificado por ASPV</span>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Guía Visual de Instalación en Android (3 pasos) -->
-    <section id="instalacion" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Instalación paso a paso</span>
-          <h2 class="section-title">Guía Visual de Instalación en Android</h2>
-          <p class="section-desc">
-            Al distribuirse de forma corporativa directa fuera de Play Store, sigue estos <strong>3 sencillos pasos</strong> para instalar o actualizar tu aplicación.
-          </p>
-        </div>
-
-        <div class="steps-grid">
-          <!-- Paso 1 -->
-          <article class="step-card">
-            <div class="step-card__top">
-              <span class="step-number">Paso 1</span>
-              <div class="step-illustration" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none">
-                  <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
-                  <rect x="20" y="25" width="24" height="10" rx="5" fill="#2563EB"/>
-                  <path d="M32 14v8m0 0l-3.5-3.5M32 22l3.5-3.5" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                  <rect x="20" y="42" width="24" height="4" rx="2" fill="#1E293B"/>
-                  <rect x="20" y="42" width="17" height="4" rx="2" fill="#10B981"/>
-                </svg>
-              </div>
-            </div>
-            <h3 class="step-title">Descargar el paquete</h3>
-            <p class="step-text">
-              Toca el botón de descarga principal arriba y espera a que termine de bajar el archivo <code>.apk</code> en tu teléfono. Si tu navegador pide confirmación, pulsa <strong>Descargar de todos modos</strong>.
-            </p>
-          </article>
-
-          <!-- Paso 2 -->
-          <article class="step-card">
-            <div class="step-card__top">
-              <span class="step-number">Paso 2</span>
-              <div class="step-illustration" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none">
-                  <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
-                  <rect x="18" y="14" width="28" height="14" rx="4" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
-                  <circle cx="24" cy="21" r="3" fill="#38BDF8"/>
-                  <line x1="30" y1="19" x2="42" y2="19" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
-                  <line x1="30" y1="23" x2="38" y2="23" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
-                  <path d="M23 38h18l-2 10H21l2-10z" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.8" stroke-linejoin="round"/>
-                </svg>
-              </div>
-            </div>
-            <h3 class="step-title">Abrir el instalador</h3>
-            <p class="step-text">
-              Al finalizar, abre el archivo descargado tocando el aviso en tu <strong>barra de notificaciones</strong> o buscándolo directamente en la carpeta <em>Descargas</em> de tu dispositivo.
-            </p>
-          </article>
-
-          <!-- Paso 3 -->
-          <article class="step-card">
-            <div class="step-card__top">
-              <span class="step-number">Paso 3</span>
-              <div class="step-illustration" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none">
-                  <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
-                  <rect x="19" y="18" width="26" height="12" rx="6" fill="#1E293B"/>
-                  <rect x="27" y="20" width="16" height="8" rx="4" fill="#10B981"/>
-                  <circle cx="39" cy="24" r="3" fill="#FFFFFF"/>
-                  <rect x="21" y="38" width="22" height="9" rx="4.5" fill="#2563EB"/>
-                  <path d="M28 42.5l2.5 2.5 5.5-5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-            </div>
-            <h3 class="step-title">Autorizar fuente e instalar</h3>
-            <p class="step-text">
-              Si Android muestra un aviso de seguridad, toca <em>Configuración</em> &rarr; activa <strong>"Permitir desde esta fuente"</strong> &rarr; regresa atrás y pulsa <strong>Instalar</strong>.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Manual Rápido de Uso en Campo -->
-    <section id="manual" class="section section--alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Operación Diaria</span>
-          <h2 class="section-title">Manual Rápido de Uso en Campo</h2>
-          <p class="section-desc">
-            Conoce los módulos principales de <strong>ASPV Móvil</strong> diseñados para agilizar tu atención de siniestros y seguimiento administrativo.
-          </p>
-        </div>
-
-        <div class="manual-grid">
-          <!-- Tarjeta 1: Acceso -->
-          <article class="manual-card">
-            <div class="manual-icon manual-icon--blue" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-              </svg>
-            </div>
-            <div class="manual-content">
-              <h3 class="manual-title">Acceso</h3>
-              <p class="manual-text">
-                Inicia sesión utilizando tu <strong>correo corporativo y contraseña</strong> asignados por Gerencia. Tu sesión permanece protegida para acceso inmediato al llegar al lugar del siniestro.
-              </p>
-            </div>
-          </article>
-
-          <!-- Tarjeta 2: Gestión de Siniestros -->
-          <article class="manual-card">
-            <div class="manual-icon manual-icon--amber" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10" />
-                <polyline points="12 6 12 12 16 14" />
-              </svg>
-            </div>
-            <div class="manual-content">
-              <h3 class="manual-title">Gestión de Siniestros</h3>
-              <p class="manual-text">
-                Alta de expediente en sitio, captura ágil de fotos, subida de documentos oficiales (<strong>DOA, ORD, PM</strong>) y monitoreo visual del <strong>reloj de 24 horas</strong> antes de penalización.
-              </p>
-            </div>
-          </article>
-
-          <!-- Tarjeta 3: Mis Pagos y Comisiones -->
-          <article class="manual-card">
-            <div class="manual-icon manual-icon--emerald" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="12" y1="1" x2="12" y2="23" />
-                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-              </svg>
-            </div>
-            <div class="manual-content">
-              <h3 class="manual-title">Mis Pagos y Comisiones</h3>
-              <p class="manual-text">
-                Consulta transparente de tarifas aplicables (<strong>Local, Foráneo, KM, KM Inbursa</strong>), desglose por expediente atendido y descarga directa de tu <strong>reporte en Excel</strong>.
-              </p>
-            </div>
-          </article>
-
-          <!-- Tarjeta 4: Comunicación -->
-          <article class="manual-card">
-            <div class="manual-icon manual-icon--purple" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-              </svg>
-            </div>
-            <div class="manual-content">
-              <h3 class="manual-title">Comunicación</h3>
-              <p class="manual-text">
-                Mantente coordinado en todo momento mediante el <strong>muro de avisos</strong> oficiales, consulta del <strong>calendario de guardias</strong> y <strong>chat en vivo con cabina</strong>.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 4. Footer con acceso discreto para Administradores -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-copy">
-        <span class="footer-brand">ASPV Móvil</span>
-        <span class="footer-sep">&bull;</span>
-        <span>Uso exclusivo para personal operativo y ajustadores autorizados.</span>
+        <span class="gatekeeper-pill">Acceso Corporativo Restringido</span>
+        <h1 id="gatekeeperTitle" class="gatekeeper-title">Portal Privado — ASPV Móvil</h1>
+        <p class="gatekeeper-subtitle">
+          Inicia sesión con tu cuenta corporativa de <strong>ASPV</strong> para acceder a la descarga oficial del instalador y guías operativas.
+        </p>
       </div>
 
-      <button type="button" id="openAdminModalBtn" class="btn-admin-trigger">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <form id="loginForm" class="auth-form" autocomplete="off" novalidate>
+        <div class="form-field">
+          <label for="loginEmail">Correo corporativo</label>
+          <input
+            type="email"
+            id="loginEmail"
+            name="email"
+            placeholder="usuario@aspv.com.mx"
+            autocomplete="username"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="loginPassword">Contraseña</label>
+          <input
+            type="password"
+            id="loginPassword"
+            name="password"
+            placeholder="••••••••••••"
+            autocomplete="current-password"
+            required
+          />
+        </div>
+
+        <div id="loginFeedback" class="form-feedback" role="alert" hidden></div>
+
+        <button type="submit" id="loginSubmitBtn" class="btn-primary btn-primary--gate">
+          Iniciar sesión
+        </button>
+      </form>
+
+      <div class="gatekeeper-footer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
           <path d="M7 11V7a5 5 0 0 1 10 0v4" />
         </svg>
-        <span>Administrar versiones</span>
-      </button>
+        <span>Exclusivo para ajustadores y personal autorizado de ASPV.</span>
+      </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- Modal para Administradores: Login + Publicar nueva versión -->
-  <div id="adminModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle" hidden>
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div>
-          <span class="modal-badge">Panel de Administración</span>
-          <h2 id="adminModalTitle" class="modal-title">Publicar nueva versión</h2>
+  <!-- =========================================================
+       2. VISTA DESBLOQUEADA (SOLO TRAS INICIAR SESIÓN)
+       ========================================================= -->
+  <div id="portalView" class="portal-shell" hidden>
+    <!-- Header Corporativo con Usuario y Cerrar Sesión -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#descarga" class="brand" aria-label="ASPV Móvil Inicio">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="aspvShield" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38BDF8" />
+                  <stop offset="100%" stop-color="#2563EB" />
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="44" height="44" rx="12" fill="#0F172A" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" />
+              <path d="M24 9L38 15.2V25.4C38 34.4 32.03 42.33 24 45C15.97 42.33 10 34.4 10 25.4V15.2L24 9Z" fill="url(#aspvShield)" fill-opacity="0.18" stroke="url(#aspvShield)" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M18.5 25.5L22.3 29.3L30 21" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-eyebrow">Portal Privado de Ajustadores</span>
+            <h1 class="brand-title">ASPV Móvil — Descargas y Actualizaciones</h1>
+          </div>
+        </a>
+
+        <div class="header-right">
+          <nav class="header-nav" aria-label="Navegación rápida">
+            <a href="#descarga" class="nav-link">Descargar</a>
+            <a href="#instalacion" class="nav-link">Instalación</a>
+            <a href="#manual" class="nav-link">Manual</a>
+            <a href="#publicar" id="navPublishLink" class="nav-link nav-link--admin" hidden>Publicar</a>
+          </nav>
+
+          <div class="user-session-pill">
+            <div class="user-meta">
+              <span class="session-dot" aria-hidden="true"></span>
+              <span id="connectedUserName" class="user-name">Usuario ASPV</span>
+              <span id="connectedUserRole" class="role-chip">Ajustador</span>
+            </div>
+            <button type="button" id="logoutBtn" class="btn-logout">
+              Cerrar sesión
+            </button>
+          </div>
         </div>
-        <button type="button" id="closeAdminModalBtn" class="modal-close" aria-label="Cerrar ventana">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
-        </button>
       </div>
+    </header>
 
-      <div class="modal-body">
-        <!-- Vista 1: Inicio de sesión Admin / SuperAdmin -->
-        <form id="adminLoginForm" class="admin-form" novalidate>
-          <p class="modal-helper">
-            Inicia sesión con una cuenta de nivel <strong>Admin</strong> o <strong>SuperAdmin</strong> para actualizar el archivo APK y enviar la notificación automática a los ajustadores.
-          </p>
-
-          <div class="form-field">
-            <label for="adminEmail">Correo corporativo</label>
-            <input
-              type="email"
-              id="adminEmail"
-              name="email"
-              placeholder="admin@aspv.com.mx"
-              autocomplete="username"
-              required
-            />
-          </div>
-
-          <div class="form-field">
-            <label for="adminPassword">Contraseña</label>
-            <input
-              type="password"
-              id="adminPassword"
-              name="password"
-              placeholder="••••••••••••"
-              autocomplete="current-password"
-              required
-            />
-          </div>
-
-          <div id="loginFeedback" class="form-feedback" hidden></div>
-
-          <div class="modal-actions">
-            <button type="submit" id="loginSubmitBtn" class="btn-primary">
-              Validar credenciales
-            </button>
-          </div>
-        </form>
-
-        <!-- Vista 2: Formulario de publicación de APK -->
-        <form id="publishVersionForm" class="admin-form" hidden novalidate>
-          <div class="admin-session-bar">
-            <div class="session-info">
-              <span class="session-dot"></span>
-              <div>
-                <strong id="adminUserDisplay">Administrador</strong>
-                <span id="adminRoleBadge" class="role-chip">Admin</span>
+    <main class="main-content">
+      <!-- Tarjeta de Descarga Principal -->
+      <section id="descarga" class="hero-section">
+        <div class="container">
+          <div class="download-card">
+            <div class="download-card__main">
+              <div class="platform-pill">
+                <svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+                </svg>
+                <span>Aplicación Oficial para Android (.APK)</span>
               </div>
+
+              <h2 class="hero-heading">Lleva el control operativo de tus siniestros en campo</h2>
+              <p class="hero-subtitle">
+                Descarga e instala de forma segura la versión vigente de <strong>ASPV Móvil</strong> para gestionar expedientes, evidencias fotográficas, documentos, guardias y comisiones.
+              </p>
+
+              <!-- Metadatos dinámicos de la versión -->
+              <div class="version-meta-grid" aria-live="polite">
+                <div class="meta-box">
+                  <span class="meta-label">Versión actual</span>
+                  <div class="meta-value-wrap">
+                    <span id="versionBadge" class="version-badge is-loading">Consultando...</span>
+                  </div>
+                </div>
+                <div class="meta-box">
+                  <span class="meta-label">Fecha de publicación</span>
+                  <span id="versionDate" class="meta-value is-loading">Cargando fecha...</span>
+                </div>
+              </div>
+
+              <!-- Botón Principal de Descarga Autenticada -->
+              <div class="cta-group">
+                <button
+                  type="button"
+                  id="downloadBtn"
+                  class="btn-download"
+                  disabled
+                >
+                  <span id="downloadBtnLabel" class="btn-download__label">⬇️ Descargar APK para Android</span>
+                  <span id="downloadBtnSub" class="btn-download__sub">Verificando versión vigente...</span>
+                </button>
+
+                <button type="button" id="refreshVersionBtn" class="btn-icon-secondary" title="Verificar si hay nueva actualización" aria-label="Actualizar información de versión">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                    <path d="M16 16h5v5" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Progreso de descarga del APK (Blob) -->
+              <div id="downloadProgressWrap" class="download-progress" hidden>
+                <div class="upload-progress__header">
+                  <span id="downloadProgressLabel">Descargando paquete seguro...</span>
+                  <span id="downloadProgressPct">0%</span>
+                </div>
+                <div class="upload-progress__track">
+                  <div id="downloadProgressBar" class="upload-progress__fill" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <p id="versionAlert" class="status-banner" hidden></p>
             </div>
-            <button type="button" id="adminLogoutBtn" class="btn-text-danger">Cerrar sesión</button>
+
+            <!-- Panel lateral: Notas de la versión -->
+            <aside class="download-card__notes" aria-labelledby="releaseNotesTitle">
+              <div class="notes-header">
+                <div class="notes-header__title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                    <line x1="10" y1="9" x2="8" y2="9" />
+                  </svg>
+                  <h3 id="releaseNotesTitle">Notas de la versión</h3>
+                </div>
+                <span id="statusDot" class="live-indicator" title="Conectado con servidor ASPV">En línea</span>
+              </div>
+
+              <div id="versionNotes" class="notes-body is-loading">
+                Obteniendo novedades y mejoras de esta versión desde el servidor de ASPV...
+              </div>
+
+              <div class="requirements-strip">
+                <div class="req-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                    <line x1="12" y1="18" x2="12.01" y2="18" />
+                  </svg>
+                  <span>Requiere Android 8.0 o superior</span>
+                </div>
+                <div class="req-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                  <span>Descarga cifrada con sesión corporativa</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guía Visual de Instalación en Android (3 pasos) -->
+      <section id="instalacion" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Instalación paso a paso</span>
+            <h2 class="section-title">Guía Visual de Instalación en Android</h2>
+            <p class="section-desc">
+              Al distribuirse de forma corporativa directa fuera de Play Store, sigue estos <strong>3 sencillos pasos</strong> para instalar o actualizar tu aplicación.
+            </p>
           </div>
 
-          <div class="form-field">
-            <label for="newVersionNumber">Número de versión <span class="req">*</span></label>
-            <input
-              type="text"
-              id="newVersionNumber"
-              name="version"
-              placeholder="Ej. 1.2.0"
-              required
-            />
-            <span class="field-hint">Usa formato semántico limpio (ej. <code>1.1.0</code> o <code>v1.1.0</code>).</span>
+          <div class="steps-grid">
+            <!-- Paso 1 -->
+            <article class="step-card">
+              <div class="step-card__top">
+                <span class="step-number">Paso 1</span>
+                <div class="step-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+                    <rect x="20" y="25" width="24" height="10" rx="5" fill="#2563EB"/>
+                    <path d="M32 14v8m0 0l-3.5-3.5M32 22l3.5-3.5" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="20" y="42" width="24" height="4" rx="2" fill="#1E293B"/>
+                    <rect x="20" y="42" width="17" height="4" rx="2" fill="#10B981"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="step-title">Descargar el paquete</h3>
+              <p class="step-text">
+                Toca el botón de descarga principal arriba y espera a que termine de bajar el archivo <code>.apk</code> en tu teléfono. Si tu navegador pide confirmación, pulsa <strong>Descargar de todos modos</strong>.
+              </p>
+            </article>
+
+            <!-- Paso 2 -->
+            <article class="step-card">
+              <div class="step-card__top">
+                <span class="step-number">Paso 2</span>
+                <div class="step-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+                    <rect x="18" y="14" width="28" height="14" rx="4" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                    <circle cx="24" cy="21" r="3" fill="#38BDF8"/>
+                    <line x1="30" y1="19" x2="42" y2="19" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="30" y1="23" x2="38" y2="23" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M23 38h18l-2 10H21l2-10z" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="step-title">Abrir el instalador</h3>
+              <p class="step-text">
+                Al finalizar, abre el archivo descargado tocando el aviso en tu <strong>barra de notificaciones</strong> o buscándolo directamente en la carpeta <em>Descargas</em> de tu dispositivo.
+              </p>
+            </article>
+
+            <!-- Paso 3 -->
+            <article class="step-card">
+              <div class="step-card__top">
+                <span class="step-number">Paso 3</span>
+                <div class="step-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <rect x="14" y="6" width="36" height="52" rx="7" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+                    <rect x="19" y="18" width="26" height="12" rx="6" fill="#1E293B"/>
+                    <rect x="27" y="20" width="16" height="8" rx="4" fill="#10B981"/>
+                    <circle cx="39" cy="24" r="3" fill="#FFFFFF"/>
+                    <rect x="21" y="38" width="22" height="9" rx="4.5" fill="#2563EB"/>
+                    <path d="M28 42.5l2.5 2.5 5.5-5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="step-title">Autorizar fuente e instalar</h3>
+              <p class="step-text">
+                Si Android muestra un aviso de seguridad, toca <em>Configuración</em> &rarr; activa <strong>"Permitir desde esta fuente"</strong> &rarr; regresa atrás y pulsa <strong>Instalar</strong>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Manual Rápido de Uso en Campo -->
+      <section id="manual" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Operación Diaria</span>
+            <h2 class="section-title">Manual Rápido de Uso en Campo</h2>
+            <p class="section-desc">
+              Conoce los módulos principales de <strong>ASPV Móvil</strong> diseñados para agilizar tu atención de siniestros y seguimiento administrativo.
+            </p>
           </div>
 
-          <div class="form-field">
-            <label for="apkFileInput">Archivo instalador (.apk) <span class="req">*</span></label>
-            <label for="apkFileInput" id="apkDropzone" class="file-dropzone">
-              <input
-                type="file"
-                id="apkFileInput"
-                name="apk"
-                accept=".apk,application/vnd.android.package-archive"
-                required
-              />
-              <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="17 8 12 3 7 8" />
-                <line x1="12" y1="3" x2="12" y2="15" />
-              </svg>
-              <span id="apkFileName" class="dropzone-title">Haz clic o arrastra aquí el archivo .apk</span>
-              <span id="apkFileSize" class="dropzone-sub">Solo paquetes Android (.apk) firmados</span>
-            </label>
-          </div>
+          <div class="manual-grid">
+            <article class="manual-card">
+              <div class="manual-icon manual-icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <div class="manual-content">
+                <h3 class="manual-title">Acceso</h3>
+                <p class="manual-text">
+                  Inicia sesión utilizando tu <strong>correo corporativo y contraseña</strong> asignados por Gerencia. Tu sesión permanece protegida para acceso inmediato al llegar al lugar del siniestro.
+                </p>
+              </div>
+            </article>
 
-          <div class="form-field">
-            <label for="newVersionNotes">Notas de la versión <span class="req">*</span></label>
-            <textarea
-              id="newVersionNotes"
-              name="notas"
-              rows="4"
-              placeholder="- Mejoras en carga de fotos de siniestros&#10;- Optimización del reloj de 24 horas&#10;- Corrección de errores menores"
-              required
-            ></textarea>
-          </div>
+            <article class="manual-card">
+              <div class="manual-icon manual-icon--amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="manual-content">
+                <h3 class="manual-title">Gestión de Siniestros</h3>
+                <p class="manual-text">
+                  Alta de expediente en sitio, captura ágil de fotos, subida de documentos oficiales (<strong>DOA, ORD, PM</strong>) y monitoreo visual del <strong>reloj de 24 horas</strong> antes de penalización.
+                </p>
+              </div>
+            </article>
 
-          <!-- Barra de progreso de subida -->
-          <div id="uploadProgressWrap" class="upload-progress" hidden>
-            <div class="upload-progress__header">
-              <span id="uploadProgressLabel">Subiendo archivo APK...</span>
-              <span id="uploadProgressPct">0%</span>
+            <article class="manual-card">
+              <div class="manual-icon manual-icon--emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23" />
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <div class="manual-content">
+                <h3 class="manual-title">Mis Pagos y Comisiones</h3>
+                <p class="manual-text">
+                  Consulta transparente de tarifas aplicables (<strong>Local, Foráneo, KM, KM Inbursa</strong>), desglose por expediente atendido y descarga directa de tu <strong>reporte en Excel</strong>.
+                </p>
+              </div>
+            </article>
+
+            <article class="manual-card">
+              <div class="manual-icon manual-icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <div class="manual-content">
+                <h3 class="manual-title">Comunicación</h3>
+                <p class="manual-text">
+                  Mantente coordinado en todo momento mediante el <strong>muro de avisos</strong> oficiales, consulta del <strong>calendario de guardias</strong> y <strong>chat en vivo con cabina</strong>.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           3. PANEL DE PUBLICACIÓN (SOLO VISIBLE PARA ADMIN / SUPERADMIN)
+           ========================================================= -->
+      <section id="publicar" class="section admin-publish-section" hidden>
+        <div class="container">
+          <div class="publish-panel">
+            <div class="publish-panel__header">
+              <div>
+                <span class="section-tag">Administración de Versiones</span>
+                <h2 class="section-title">Publicar nueva versión de ASPV Móvil</h2>
+                <p class="section-desc">
+                  Sube el nuevo archivo <code>.apk</code> firmado, indica el número de versión y redacta las notas de cambio. Al publicar, el portal actualizará automáticamente la descarga y notificará a los ajustadores.
+                </p>
+              </div>
+              <span id="publishAdminRoleChip" class="admin-access-badge">Acceso Admin</span>
             </div>
-            <div class="upload-progress__track">
-              <div id="uploadProgressBar" class="upload-progress__fill" style="width: 0%"></div>
-            </div>
-          </div>
 
-          <div id="publishFeedback" class="form-feedback" hidden></div>
+            <form id="publishVersionForm" class="publish-form" novalidate>
+              <div class="publish-form__grid">
+                <div class="form-field">
+                  <label for="newVersionNumber">Número de versión <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="newVersionNumber"
+                    name="version"
+                    placeholder="Ej. 1.2.0"
+                    required
+                  />
+                  <span class="field-hint">Formato semántico recomendado (ej. <code>1.2.0</code>).</span>
+                </div>
 
-          <div class="modal-actions">
-            <button type="submit" id="publishSubmitBtn" class="btn-primary btn-primary--publish">
-              Publicar versión y notificar ajustadores
-            </button>
+                <div class="form-field">
+                  <label for="apkFileInput">Archivo instalador (.apk) <span class="req">*</span></label>
+                  <label for="apkFileInput" id="apkDropzone" class="file-dropzone">
+                    <input
+                      type="file"
+                      id="apkFileInput"
+                      name="apk"
+                      accept=".apk,application/vnd.android.package-archive"
+                      required
+                    />
+                    <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                    <span id="apkFileName" class="dropzone-title">Haz clic o arrastra aquí el archivo .apk</span>
+                    <span id="apkFileSize" class="dropzone-sub">Solo paquetes Android (.apk) firmados</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="newVersionNotes">Notas de la versión <span class="req">*</span></label>
+                <textarea
+                  id="newVersionNotes"
+                  name="notas"
+                  rows="4"
+                  placeholder="- Mejoras en carga de fotos de siniestros&#10;- Optimización del reloj de 24 horas&#10;- Corrección de errores menores"
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Barra de progreso de subida -->
+              <div id="uploadProgressWrap" class="upload-progress" hidden>
+                <div class="upload-progress__header">
+                  <span id="uploadProgressLabel">Subiendo archivo APK...</span>
+                  <span id="uploadProgressPct">0%</span>
+                </div>
+                <div class="upload-progress__track">
+                  <div id="uploadProgressBar" class="upload-progress__fill" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div id="publishFeedback" class="form-feedback" role="status" hidden></div>
+
+              <div class="publish-actions">
+                <button type="submit" id="publishSubmitBtn" class="btn-primary btn-primary--publish">
+                  Publicar versión y notificar ajustadores
+                </button>
+              </div>
+            </form>
           </div>
-        </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Privado -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-copy">
+          <span class="footer-brand">ASPV Móvil</span>
+          <span class="footer-sep">&bull;</span>
+          <span>Portal privado de uso exclusivo para ajustadores y administradores autorizados.</span>
+        </div>
+        <span class="footer-security-tag">Sesión protegida</span>
       </div>
-    </div>
+    </footer>
   </div>
 
   <script src="app.js" defer></script>
