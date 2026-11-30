@@ -9,7 +9,7 @@ export const ENDPOINTS = {
 
 export const SESSION_STORAGE_KEY = 'aspv_portal_session_v2';
 
-export const ADMIN_ROLES = new Set(['superadmin', 'admin']);
+export const ADMIN_ROLES = new Set(['superadmin']);
 export const ALLOWED_ROLES = new Set(['superadmin', 'admin', 'ajustador']);
 
 export const APK_UPLOAD_FIELD_CANDIDATES = ['apk', 'archivo', 'file'];

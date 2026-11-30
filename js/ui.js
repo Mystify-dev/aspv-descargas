@@ -155,14 +155,16 @@ export function showUnlockedView(session) {
   dom.portalView.hidden = false;
   document.title = 'ASPV Móvil — Portal Privado de Descargas';
 
+  const isSuperAdmin = Boolean(session.isAdmin && session.roleLabel === 'SuperAdmin');
+
   dom.connectedUserName.textContent = session.name || session.email || 'Usuario ASPV';
   dom.connectedUserRole.textContent = session.roleLabel;
-  dom.connectedUserRole.classList.toggle('is-admin', Boolean(session.isAdmin));
+  dom.connectedUserRole.classList.toggle('is-admin', isSuperAdmin);
 
-  if (session.isAdmin) {
+  if (isSuperAdmin) {
     dom.adminPublishSection.hidden = false;
     dom.navPublishLink.hidden = false;
-    dom.publishAdminRoleChip.textContent = `Acceso ${session.roleLabel}`;
+    dom.publishAdminRoleChip.textContent = 'Acceso SuperAdmin';
   } else {
     dom.adminPublishSection.hidden = true;
     dom.navPublishLink.hidden = true;

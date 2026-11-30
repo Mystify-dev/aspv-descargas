@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/jpeg" href="imagenes/LogoASPV.jpg" />
   <link rel="apple-touch-icon" href="imagenes/LogoASPV.jpg" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1.1.0" />
 </head>
 <body>
   <!-- Ambient Background Accents -->
@@ -376,7 +376,7 @@
       </section>
 
       <!-- =========================================================
-           3. PANEL DE PUBLICACIÓN (SOLO VISIBLE PARA ADMIN / SUPERADMIN)
+           3. PANEL DE PUBLICACIÓN (SOLO VISIBLE PARA SUPERADMIN)
            ========================================================= -->
       <section id="publicar" class="section admin-publish-section" hidden>
         <div class="container">
@@ -389,7 +389,7 @@
                   Sube el nuevo archivo <code>.apk</code> firmado, indica el número de versión y redacta las notas de cambio. Al publicar, el portal actualizará automáticamente la descarga y notificará a los ajustadores.
                 </p>
               </div>
-              <span id="publishAdminRoleChip" class="admin-access-badge">Acceso Admin</span>
+              <span id="publishAdminRoleChip" class="admin-access-badge">Acceso SuperAdmin</span>
             </div>
 
             <form id="publishVersionForm" class="publish-form" novalidate>
@@ -475,6 +475,6 @@
     </footer>
   </div>
 
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/main.js?v=1.1.0"></script>
 </body>
 </html>

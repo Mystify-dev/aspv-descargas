@@ -4,8 +4,8 @@ import {
   fetchVersionMetadata,
   loginRequest,
   publishNewVersion
-} from './api.js';
-import { clearSession, createAuthorizedSession, getActiveSession } from './auth.js';
+} from './api.js?v=1.1.0';
+import { clearSession, createAuthorizedSession, getActiveSession } from './auth.js?v=1.1.0';
 import {
   dom,
   formatBytes,
@@ -25,7 +25,7 @@ import {
   triggerBlobDownload,
   updateDownloadProgress,
   updateUploadProgress
-} from './ui.js';
+} from './ui.js?v=1.1.0';
 
 let currentVersionRaw = '';
 let selectedApkFile = null;
@@ -264,8 +264,9 @@ async function handlePublishSubmit(event) {
   setFeedback(dom.publishFeedback, '', 'error');
 
   const session = getActiveSession();
-  if (!session || !session.isAdmin) {
-    lockPortal('Tu sesión administrativa ha expirado. Inicia sesión nuevamente.');
+  const isSuperAdmin = Boolean(session && session.isAdmin && session.roleLabel === 'SuperAdmin');
+  if (!isSuperAdmin) {
+    lockPortal('Solo usuarios con rol SuperAdmin pueden publicar nuevas versiones.');
     return;
   }
 

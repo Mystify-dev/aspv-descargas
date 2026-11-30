@@ -1,4 +1,4 @@
-import { ADMIN_ROLES, SESSION_STORAGE_KEY, UNAUTHORIZED_MSG } from './config.js';
+import { ADMIN_ROLES, SESSION_STORAGE_KEY, UNAUTHORIZED_MSG } from './config.js?v=1.1.0';
 
 export function decodeJwtPayload(token) {
   try {
@@ -76,24 +76,29 @@ export function evaluateUserAccess(payload, jwtClaims) {
     (v) => v === 1 || v === true || v === '1' || String(v).toLowerCase() === 'true'
   );
 
-  let adminRole = null;
+  let isSuperAdmin = false;
+  let hasAdminRole = false;
   let hasAjustadorRole = false;
 
   for (const r of roles) {
     const normalized = r.replace(/[\s_-]/g, '').toLowerCase();
     if (ADMIN_ROLES.has(normalized)) {
-      adminRole = normalized === 'superadmin' ? 'SuperAdmin' : 'Admin';
+      isSuperAdmin = true;
+    } else if (normalized === 'admin') {
+      hasAdminRole = true;
     }
     if (normalized === 'ajustador') {
       hasAjustadorRole = true;
     }
   }
 
-  const isAdmin = Boolean(adminRole);
   const isAjustador = hasAjustadorRole || hasEsAjustadorFlag;
 
-  if (isAdmin) {
-    return { allowed: true, isAdmin: true, roleLabel: adminRole };
+  if (isSuperAdmin) {
+    return { allowed: true, isAdmin: true, roleLabel: 'SuperAdmin' };
+  }
+  if (hasAdminRole) {
+    return { allowed: true, isAdmin: false, roleLabel: 'Admin' };
   }
   if (isAjustador) {
     return { allowed: true, isAdmin: false, roleLabel: 'Ajustador' };

@@ -1,5 +1,5 @@
-import { APK_UPLOAD_FIELD_CANDIDATES, ENDPOINTS } from './config.js';
-import { getActiveSession } from './auth.js';
+import { APK_UPLOAD_FIELD_CANDIDATES, ENDPOINTS } from './config.js?v=1.1.0';
+import { getActiveSession } from './auth.js?v=1.1.0';
 
 export class ApiAuthError extends Error {
   constructor(message = 'Tu sesión ha expirado. Inicia sesión nuevamente.') {
@@ -189,8 +189,9 @@ function sendMultipartUpload({ token, fileFieldName, file, version, notas, onPro
 
 export async function publishNewVersion({ file, version, notas, onProgress }) {
   const session = getActiveSession();
-  if (!session?.token || !session.isAdmin) {
-    throw new ApiAuthError('Tu sesión administrativa ha expirado. Inicia sesión nuevamente.');
+  const isSuperAdmin = Boolean(session?.token && session.isAdmin && session.roleLabel === 'SuperAdmin');
+  if (!isSuperAdmin) {
+    throw new ApiAuthError('Se requiere rol SuperAdmin vigente para publicar nuevas versiones.');
   }
 
   let result = null;
