@@ -1,7 +1,7 @@
 export const API_BASE_URL = 'https://api.aspv.com.mx';
 
 export const ENDPOINTS = {
-  login: `${API_BASE_URL}/api/auth/login`,
+  login: `${API_BASE_URL}/api/login`,
   version: `${API_BASE_URL}/api/app/version`,
   download: `${API_BASE_URL}/api/app/descargar`,
   publish: `${API_BASE_URL}/api/app/publicar-version`
