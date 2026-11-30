@@ -22,36 +22,18 @@ function extractErrorMessage(body, fallback) {
   return Array.isArray(serverMsg) ? serverMsg.join(', ') : String(serverMsg);
 }
 
-export async function loginRequest(email, password) {
-  const firstAttempt = await fetch(ENDPOINTS.login, {
+export async function loginRequest(correo, password) {
+  const response = await fetch(ENDPOINTS.login, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       Accept: 'application/json'
     },
     cache: 'no-store',
-    body: JSON.stringify({ email, password })
+    body: JSON.stringify({ correo, password })
   });
 
-  let response = firstAttempt;
-  let body = await parseJsonSafe(firstAttempt);
-
-  // Respaldo automático si el DTO del backend requiere "correo"
-  if (firstAttempt.status === 400) {
-    const msg = JSON.stringify(body || '').toLowerCase();
-    if (msg.includes('correo') && !msg.includes('credenciales')) {
-      response = await fetch(ENDPOINTS.login, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json'
-        },
-        cache: 'no-store',
-        body: JSON.stringify({ correo: email, password })
-      });
-      body = await parseJsonSafe(response);
-    }
-  }
+  const body = await parseJsonSafe(response);
 
   if (!response.ok) {
     const fallback =
